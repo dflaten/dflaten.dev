@@ -16,7 +16,7 @@ In one line - The ability to easily manage multiple agents at one time, includin
 In the past year many options have been released for managing work done by Agents. [Orca](https://orca.dev/), [T3 Code](https://t3.codes/), [Paseo](https://paseo.sh/) are currently some of the most popular options. I haven't had much experience with them but they bring an easy way to get into running multiple agents on a code base using git worktrees to get work done in parallel.
 
 ## My Personal Setup
-I created [my own ADE](https://github.com/dflaten/dux) forked from an existing one. My ADE is terminal based and doesn't have all the extras you might see in the others like a mobile app integrated with it. Thanks to Agents I've been able to add a lot of features to it as tools have improved and I've found gaps in what I have versus what I want.
+I created [my own ADE](https://github.com/dflaten/yvo) forked from an existing one. My ADE is terminal based and doesn't have all the extras you might see in the others like a mobile app integrated with it. Thanks to Agents I've been able to add a lot of features to it as tools have improved and I've found gaps in what I have versus what I want.
 
-<img src="./dux-multi-repo.png" alt="Dux Multi Repo Screenshot" width="320" />
+<img src="./yvo-multi-repo.png" alt="Yvo Multi Repo Screenshot" width="320" />
 
