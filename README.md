@@ -23,13 +23,13 @@ things I had been looking for when trying to create my own site.
 | `make serve` | Serves `dist/` at `http://localhost:8080` with Python's `http.server`. |
 | `make test` | Runs the build's unit tests. |
 | `make lint` | Runs `ruff` (via `uv run`). |
-| `make typecheck` | Runs `pyrefly` (via `uv run`). |
+| `make typecheck` | Runs `ty` (via `uv run`). |
 | `make check` | Runs lint, typecheck, and tests — the same checks CI runs. |
 
 ## Development
 
 Run `uv sync` after cloning to create the virtualenv. Typing is checked with
-[pyrefly](https://pyrefly.org/) and linting with [ruff](https://docs.astral.sh/ruff/); both are
+[ty](https://docs.astral.sh/ty/) and linting with [ruff](https://docs.astral.sh/ruff/); both are
 development dependencies.
 
 ## CI and deployment

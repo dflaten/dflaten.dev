@@ -13,6 +13,6 @@ lint:
 	uv run ruff check .
 
 typecheck:
-	uv run pyrefly check
+	uv run ty check
 
 check: lint typecheck test

@@ -10,10 +10,17 @@ dependencies = []
 dev = [
     "frontmatter>=3.0.8",
     "ruff>=0.9.1",
-    "pyrefly"
+    "ty>=1.1,<2.0",
 ]
-[tool.pyrefly]
-project_includes = ["*.py", "tests/**/*.py"]
-project_excludes = ["**/.[!/.]*", "**/*venv/**"]
-search_path = ["."]
-ignore_errors_in_generated_code = true
+
+[tool.ty.environment]
+python-version = "3.13"
+
+[tool.ty.src]
+include = ["build.py", "tests"]
+respect-ignore-files = true
+exclude = [".venv", ".codex-venv"]
+
+[tool.ty.terminal]
+output-format = "full"
+error-on-warning = false
